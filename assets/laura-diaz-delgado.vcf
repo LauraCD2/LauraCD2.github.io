@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Diaz-Delgado;Laura Camila;;;
+FN:Laura Camila Diaz-Delgado
+TITLE:Research Assistant
+ORG:Universidad Industrial de Santander;High Dimensional Signal Processing Group (HDSP)
+EMAIL;TYPE=INTERNET,PREF:lauracamiladiazdelgado@gmail.com
+URL:https://lauracd2.github.io/
+ADR;TYPE=WORK:;;;Bucaramanga;;;Colombia
+NOTE:Computational imaging and inverse problems. First author of Frozen CLIP Priors (ECCV 2026).
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/laura-c-diaz-delgado-689a55209/
+REV:2026-12-21T00:00:00Z
+END:VCARD
