@@ -3,36 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laura Camila Diaz Delgado · enlaces</title>
-<meta name="description" content="Investigación en imagen computacional y problemas inversos. Paper ECCV 2026, código, CV y perfiles.">
+<title>Laura Camila Diaz Delgado</title>
+<meta name="description" content="Investigadora en imagen computacional y problemas inversos. Paper ECCV 2026, código, CV y perfiles.">
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Laura Camila Diaz Delgado">
 <meta property="og:description" content="Imagen computacional y problemas inversos · UIS · Paper ECCV 2026">
 <meta property="og:url" content="https://lauracd2.github.io/links/">
-<meta property="og:image" content="https://lauracd2.github.io/assets/laura.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://lauracd2.github.io/assets/laura-links-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23C2007B'/><text x='50' y='54' font-family='sans-serif' font-size='54' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'>L</text></svg>">
 
 <style>
 :root{
   --magenta:#C2007B;
-  --magenta-bright:#E5008F;
-  --magenta-tint:#FDEFF7;
-  --magenta-line:#F3D2E6;
-  --ink:#17121B;
-  --ink-2:#3D3446;
-  --ink-3:#6B6175;
-  --bg:#FCFBFC;
+  --pink:#F0369C;          /* el rosa de las flores del vestido */
+  --pink-soft:#FFEAF5;
+  --ink:#140E13;
+  --ink-2:#5A5059;
+  --bg:#FEFEFE;            /* igual al fondo de la foto, para que funda */
   --surface:#FFFFFF;
-  --line:#EAE6EC;
   --sans:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
-  --display:'Inter Tight','Inter',ui-sans-serif,system-ui,sans-serif;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{color-scheme:light;-webkit-text-size-adjust:100%}
@@ -40,100 +37,118 @@ body{
   margin:0;min-height:100svh;background:var(--bg);color:var(--ink-2);
   font-family:var(--sans);font-size:16px;line-height:1.6;
   -webkit-font-smoothing:antialiased;
-  display:flex;flex-direction:column;align-items:center;
-  padding:48px 20px 40px;position:relative;overflow-x:hidden;
+  display:flex;justify-content:center;
+  padding:0 18px 44px;position:relative;overflow-x:hidden;
 }
-body::before{
-  content:"";position:absolute;inset:-180px 0 auto -20%;height:560px;z-index:0;
-  background:radial-gradient(60% 60% at 50% 25%,var(--magenta-tint) 0%,transparent 70%);
-  pointer-events:none;
-}
-.wrap{position:relative;z-index:1;width:100%;max-width:440px;text-align:center}
+/* resplandor magenta: recoge el color del vestido y tiñe el blanco */
+body::before,body::after{content:"";position:absolute;z-index:0;pointer-events:none;border-radius:50%}
+body::before{top:-120px;right:-140px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(240,54,156,.17),transparent 70%)}
+body::after{top:300px;left:-180px;width:380px;height:380px;
+  background:radial-gradient(circle,rgba(194,0,123,.12),transparent 70%)}
+.wrap{position:relative;z-index:1;width:100%;max-width:400px}
 
-/* --- perfil --- */
-.photo{
-  width:104px;height:104px;margin:0 auto 18px;border-radius:50%;
-  overflow:hidden;border:2px solid var(--magenta-line);
-  box-shadow:0 8px 28px -14px rgba(23,18,27,.4);
+/* ---------- foto ---------- */
+.hero{position:relative;margin:0 -4px -34px}
+.hero img{
+  width:100%;height:auto;display:block;
+  -webkit-mask-image:linear-gradient(to bottom,#000 42%,rgba(0,0,0,.78) 60%,rgba(0,0,0,.34) 78%,rgba(0,0,0,.1) 89%,transparent 97%);
+          mask-image:linear-gradient(to bottom,#000 42%,rgba(0,0,0,.78) 60%,rgba(0,0,0,.34) 78%,rgba(0,0,0,.1) 89%,transparent 97%);
 }
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
-h1{
-  font-family:var(--display);font-size:1.6rem;font-weight:800;letter-spacing:-.03em;
-  color:var(--ink);margin:0 0 8px;line-height:1.2;
+
+/* ---------- nombre ---------- */
+.name{
+  position:relative;text-align:center;margin:0 0 14px;
+  font-family:var(--serif);font-weight:500;color:var(--ink);
+  font-size:clamp(2rem,10vw,2.5rem);line-height:1.02;letter-spacing:-.02em;
 }
-.bio{font-size:14.5px;color:var(--ink-3);margin:0 0 6px;text-wrap:balance}
-.bio b{color:var(--magenta);font-weight:600}
+.name .last{
+  display:block;font-style:italic;color:var(--magenta);
+  font-size:.86em;margin-top:.1em;
+}
+.rule{
+  width:46px;height:2px;margin:0 auto 16px;border-radius:2px;
+  background:linear-gradient(90deg,var(--magenta),var(--pink));
+}
+.bio{
+  text-align:center;font-size:14.5px;color:var(--ink-2);margin:0 0 4px;
+  text-wrap:balance;
+}
+.bio b{color:var(--ink);font-weight:600}
 .where{
-  font-size:12.5px;color:var(--ink-3);margin:0 0 30px;
+  text-align:center;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--magenta);margin:0 0 30px;font-weight:500;
 }
 
-/* --- botones --- */
-.links{display:grid;gap:11px;margin-bottom:30px}
+/* ---------- botones ---------- */
+.links{display:grid;gap:10px;margin-bottom:28px}
 .btn{
   display:flex;align-items:center;gap:13px;text-align:left;
-  padding:15px 17px;border-radius:14px;
-  background:var(--surface);border:1px solid var(--line);
-  color:var(--ink);text-decoration:none;
-  transition:transform .15s,border-color .15s,background .15s;
+  padding:14px 16px;border-radius:17px;
+  background:var(--surface);color:var(--ink);text-decoration:none;
+  box-shadow:0 1px 2px rgba(20,14,19,.05),0 10px 24px -16px rgba(20,14,19,.45);
+  transition:transform .16s,box-shadow .16s,background .16s;
 }
 .btn:active{transform:scale(.985)}
 @media(hover:hover){
-  .btn:hover{border-color:var(--magenta-line);background:var(--magenta-tint);transform:translateY(-1px)}
+  .btn:hover{transform:translateY(-2px);background:var(--pink-soft);
+    box-shadow:0 2px 4px rgba(194,0,123,.08),0 14px 30px -16px rgba(194,0,123,.5)}
 }
 .btn .ico{
-  width:36px;height:36px;flex:none;border-radius:10px;display:grid;place-items:center;
-  background:var(--magenta-tint);color:var(--magenta);border:1px solid var(--magenta-line);
+  width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--pink-soft),#FFD8EC);color:var(--magenta);
 }
 .btn .ico svg{width:17px;height:17px}
 .btn .txt{min-width:0;flex:1}
-.btn .t{
-  font-family:var(--display);font-weight:600;font-size:15px;
-  letter-spacing:-.015em;line-height:1.3;display:block;
+.btn .t{font-weight:600;font-size:14.5px;letter-spacing:-.01em;line-height:1.3;display:block}
+.btn .s{font-size:12px;color:var(--ink-2);line-height:1.35;display:block;margin-top:1px}
+.btn .arrow{width:14px;height:14px;flex:none;color:#C9BFC7}
+
+/* el destacado lleva el magenta lleno */
+.btn.hot{
+  background:linear-gradient(135deg,var(--magenta),var(--pink));
+  box-shadow:0 2px 4px rgba(194,0,123,.2),0 14px 30px -14px rgba(194,0,123,.75);
 }
-.btn .s{font-size:12.5px;color:var(--ink-3);line-height:1.35;display:block;margin-top:1px}
-.btn .arrow{width:15px;height:15px;flex:none;color:var(--ink-3)}
+.btn.hot .t{color:#fff}
+.btn.hot .s{color:rgba(255,255,255,.85)}
+.btn.hot .ico{background:rgba(255,255,255,.2);color:#fff}
+.btn.hot .arrow{color:rgba(255,255,255,.75)}
+@media(hover:hover){.btn.hot:hover{background:linear-gradient(135deg,var(--pink),var(--magenta))}}
 
-/* destacado */
-.btn.hot{background:var(--magenta);border-color:var(--magenta)}
-.btn.hot .t,.btn.hot .s{color:#fff}
-.btn.hot .s{opacity:.82}
-.btn.hot .ico{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3);color:#fff}
-.btn.hot .arrow{color:rgba(255,255,255,.8)}
-@media(hover:hover){.btn.hot:hover{background:var(--magenta-bright);border-color:var(--magenta-bright)}}
-
-/* --- pie --- */
+/* ---------- pie ---------- */
 .ig{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:13.5px;font-weight:500;color:var(--ink-3);text-decoration:none;
-  padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  font-size:14px;font-weight:600;color:var(--magenta);text-decoration:none;
+  padding:13px;border-radius:15px;border:1.5px solid var(--pink-soft);
 }
-.ig svg{width:16px;height:16px}
-@media(hover:hover){.ig:hover{color:var(--magenta);border-color:var(--magenta-line)}}
-.foot{margin-top:22px;font-size:11.5px;color:var(--ink-3)}
-.foot a{color:var(--ink-3)}
-:focus-visible{outline:2px solid var(--magenta);outline-offset:3px;border-radius:6px}
+.ig svg{width:17px;height:17px}
+@media(hover:hover){.ig:hover{background:var(--pink-soft);border-color:#FFD8EC}}
+.foot{text-align:center;margin:18px 0 0;font-size:11px;color:#A79DA5}
+.foot a{color:#A79DA5}
+:focus-visible{outline:2px solid var(--magenta);outline-offset:3px;border-radius:8px}
 </style>
 </head>
 <body>
 <main class="wrap">
 
-  <div class="photo">
-    <img src="/assets/laura.jpg" width="640" height="723" alt="Laura Camila Diaz Delgado">
+  <div class="hero">
+    <img src="/assets/laura-links.jpg" width="860" height="1075" alt="Laura Camila Diaz Delgado">
   </div>
 
-  <h1>Laura Camila Diaz Delgado</h1>
+  <h1 class="name">Laura Camila<span class="last">Diaz Delgado</span></h1>
+  <div class="rule"></div>
   <p class="bio">Investigadora en <b>imagen computacional</b> y problemas inversos</p>
-  <p class="where">Universidad Industrial de Santander · HDSP</p>
+  <p class="where">UIS &middot; HDSP</p>
 
   <!--
     ============ CÓMO AGREGAR UN ENLACE ============
-    Copia un bloque <a class="btn"> completo y cámbiale:
-      href="..."   → la URL
-      <span class="t">  → el título del botón
-      <span class="s">  → la línea de descripción (opcional, bórrala si no la quieres)
-    El orden en el HTML es el orden en que aparecen.
-    Para destacar uno en magenta, agrégale la clase:  class="btn hot"
-    Los enlaces externos llevan target="_blank" rel="noopener"; los internos no lo necesitan.
+    Copia un bloque <a class="btn"> entero y cámbiale:
+      href="..."          → la URL
+      <span class="t">    → el título
+      <span class="s">    → la descripción (opcional, bórrala si no la quieres)
+    El orden aquí es el orden en que salen en la página.
+    Para destacarlo en magenta:  class="btn hot"   (deja solo uno así)
+    Externos llevan target="_blank" rel="noopener"; los de tu propio sitio no.
     El ícono es cualquier SVG de 24x24 dentro de <span class="ico">.
     ================================================
   -->
@@ -143,9 +158,9 @@ h1{
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></span>
       <span class="txt">
         <span class="t">Mi paper en ECCV 2026</span>
-        <span class="s">Frozen CLIP Priors · con figuras y resultados</span>
+        <span class="s">Frozen CLIP Priors · figuras y resultados</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
     <a class="btn" href="/">
@@ -154,7 +169,7 @@ h1{
         <span class="t">Mi página de investigación</span>
         <span class="s">Publicaciones, experiencia y premios</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
     <a class="btn" href="https://scholar.google.com/citations?user=jAfnVpoAAAAJ&amp;hl=es" target="_blank" rel="noopener">
@@ -163,7 +178,7 @@ h1{
         <span class="t">Google Scholar</span>
         <span class="s">Todas mis publicaciones</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
     <a class="btn" href="https://github.com/LauraCD2" target="_blank" rel="noopener">
@@ -172,7 +187,7 @@ h1{
         <span class="t">GitHub</span>
         <span class="s">Código de mis proyectos</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
     <a class="btn" href="https://www.linkedin.com/in/laura-camila-diaz-delgado-689a55209/" target="_blank" rel="noopener">
@@ -181,7 +196,7 @@ h1{
         <span class="t">LinkedIn</span>
         <span class="s">Mi perfil profesional</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
     <a class="btn" href="/assets/Laura_Diaz-Delgado_CV.pdf" target="_blank" rel="noopener">
@@ -190,7 +205,7 @@ h1{
         <span class="t">Mi CV</span>
         <span class="s">PDF</span>
       </span>
-      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
   </nav>
@@ -200,7 +215,7 @@ h1{
     @lauracd2_
   </a>
 
-  <p class="foot">© 2026 · <a href="/">lauracd2.github.io</a></p>
+  <p class="foot">© 2026 &middot; <a href="/">lauracd2.github.io</a></p>
 </main>
 </body>
 </html>
