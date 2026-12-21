@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laura Camila Diaz Delgado</title>
-<meta name="description" content="Investigadora en imagen computacional y problemas inversos. Paper ECCV 2026, código, CV y perfiles.">
+<meta name="description" content="Researcher in computational imaging and inverse problems. ECCV 2026 paper, code, CV and profiles.">
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Laura Camila Diaz Delgado">
-<meta property="og:description" content="Imagen computacional y problemas inversos · UIS · Paper ECCV 2026">
+<meta property="og:description" content="Computational imaging &amp; inverse problems · UIS · ECCV 2026 paper">
 <meta property="og:url" content="https://lauracd2.github.io/links/">
 <meta property="og:image" content="https://lauracd2.github.io/assets/laura-links-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,11 +22,11 @@
 <style>
 :root{
   --magenta:#C2007B;
-  --pink:#F0369C;          /* el rosa de las flores del vestido */
+  --pink:#F0369C;          /* the pink from the dress */
   --pink-soft:#FFEAF5;
   --ink:#140E13;
   --ink-2:#5A5059;
-  --bg:#FEFEFE;            /* igual al fondo de la foto, para que funda */
+  --bg:#FEFEFE;            /* matches the photo background so it blends */
   --surface:#FFFFFF;
   --sans:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
   --serif:'Fraunces',Georgia,'Times New Roman',serif;
@@ -40,7 +40,7 @@ body{
   display:flex;justify-content:center;
   padding:0 18px 44px;position:relative;overflow-x:hidden;
 }
-/* resplandor magenta: recoge el color del vestido y tiñe el blanco */
+/* magenta glow, picked up from the dress */
 body::before,body::after{content:"";position:absolute;z-index:0;pointer-events:none;border-radius:50%}
 body::before{top:-120px;right:-140px;width:420px;height:420px;
   background:radial-gradient(circle,rgba(240,54,156,.17),transparent 70%)}
@@ -48,7 +48,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
   background:radial-gradient(circle,rgba(194,0,123,.12),transparent 70%)}
 .wrap{position:relative;z-index:1;width:100%;max-width:400px}
 
-/* ---------- foto ---------- */
+/* ---------- photo ---------- */
 .hero{position:relative;margin:0 -4px -34px}
 .hero img{
   width:100%;height:auto;display:block;
@@ -56,7 +56,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
           mask-image:linear-gradient(to bottom,#000 42%,rgba(0,0,0,.78) 60%,rgba(0,0,0,.34) 78%,rgba(0,0,0,.1) 89%,transparent 97%);
 }
 
-/* ---------- nombre ---------- */
+/* ---------- name ---------- */
 .name{
   position:relative;text-align:center;margin:0 0 14px;
   font-family:var(--serif);font-weight:500;color:var(--ink);
@@ -80,7 +80,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
   color:var(--magenta);margin:0 0 30px;font-weight:500;
 }
 
-/* ---------- botones ---------- */
+/* ---------- buttons ---------- */
 .links{display:grid;gap:10px;margin-bottom:28px}
 .btn{
   display:flex;align-items:center;gap:13px;text-align:left;
@@ -104,7 +104,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
 .btn .s{font-size:12px;color:var(--ink-2);line-height:1.35;display:block;margin-top:1px}
 .btn .arrow{width:14px;height:14px;flex:none;color:#C9BFC7}
 
-/* el destacado lleva el magenta lleno */
+/* the featured one goes solid magenta */
 .btn.hot{
   background:linear-gradient(135deg,var(--magenta),var(--pink));
   box-shadow:0 2px 4px rgba(194,0,123,.2),0 14px 30px -14px rgba(194,0,123,.75);
@@ -115,7 +115,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
 .btn.hot .arrow{color:rgba(255,255,255,.75)}
 @media(hover:hover){.btn.hot:hover{background:linear-gradient(135deg,var(--pink),var(--magenta))}}
 
-/* ---------- pie ---------- */
+/* ---------- footer ---------- */
 .ig{
   display:flex;align-items:center;justify-content:center;gap:8px;
   font-size:14px;font-weight:600;color:var(--magenta);text-decoration:none;
@@ -137,28 +137,28 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
 
   <h1 class="name">Laura Camila<span class="last">Diaz Delgado</span></h1>
   <div class="rule"></div>
-  <p class="bio">Investigadora en <b>imagen computacional</b> y problemas inversos</p>
+  <p class="bio">Researcher in <b>computational imaging</b> and inverse problems</p>
   <p class="where">UIS &middot; HDSP</p>
 
   <!--
-    ============ CÓMO AGREGAR UN ENLACE ============
-    Copia un bloque <a class="btn"> entero y cámbiale:
-      href="..."          → la URL
-      <span class="t">    → el título
-      <span class="s">    → la descripción (opcional, bórrala si no la quieres)
-    El orden aquí es el orden en que salen en la página.
-    Para destacarlo en magenta:  class="btn hot"   (deja solo uno así)
-    Externos llevan target="_blank" rel="noopener"; los de tu propio sitio no.
-    El ícono es cualquier SVG de 24x24 dentro de <span class="ico">.
-    ================================================
+    ============ HOW TO ADD A LINK ============
+    Copy a whole <a class="btn"> block and change:
+      href="..."          -> the URL
+      <span class="t">    -> the title
+      <span class="s">    -> the one-line description (optional; delete it if unwanted)
+    The order here is the order they appear on the page.
+    To feature one in magenta:  class="btn hot"   (keep only one)
+    External links need target="_blank" rel="noopener"; your own pages do not.
+    The icon is any 24x24 SVG inside <span class="ico">.
+    ===========================================
   -->
   <nav class="links">
 
     <a class="btn hot" href="/frozen-clip-priors/">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></span>
       <span class="txt">
-        <span class="t">Mi paper en ECCV 2026</span>
-        <span class="s">Frozen CLIP Priors · figuras y resultados</span>
+        <span class="t">My ECCV 2026 paper</span>
+        <span class="s">Frozen CLIP Priors · figures and results</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
@@ -166,17 +166,17 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
     <a class="btn" href="/">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
       <span class="txt">
-        <span class="t">Mi página de investigación</span>
-        <span class="s">Publicaciones, experiencia y premios</span>
+        <span class="t">My research page</span>
+        <span class="s">Publications, experience and awards</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
 
-    <a class="btn" href="https://scholar.google.com/citations?user=jAfnVpoAAAAJ&amp;hl=es" target="_blank" rel="noopener">
+    <a class="btn" href="https://scholar.google.com/citations?user=jAfnVpoAAAAJ&amp;hl=en" target="_blank" rel="noopener">
       <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9z"/><path d="M5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg></span>
       <span class="txt">
         <span class="t">Google Scholar</span>
-        <span class="s">Todas mis publicaciones</span>
+        <span class="s">All my publications</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
@@ -185,7 +185,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
       <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.2c-3.34.72-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.24-3.24-.13-.3-.54-1.53.11-3.18 0 0 1.01-.32 3.3 1.24a11.4 11.4 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.65 1.65.24 2.88.12 3.18.77.84 1.23 1.92 1.23 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .5z"/></svg></span>
       <span class="txt">
         <span class="t">GitHub</span>
-        <span class="s">Código de mis proyectos</span>
+        <span class="s">Code for my projects</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
@@ -194,7 +194,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
       <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.4 21h5.15V9.5H2.4zM9.9 9.5h4.93v1.57h.07a5.4 5.4 0 0 1 4.86-2.67c5.2 0 6.16 3.42 6.16 7.87V21h-5.14v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V21H9.9z"/></svg></span>
       <span class="txt">
         <span class="t">LinkedIn</span>
-        <span class="s">Mi perfil profesional</span>
+        <span class="s">My professional profile</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
     </a>
@@ -202,7 +202,7 @@ body::after{top:300px;left:-180px;width:380px;height:380px;
     <a class="btn" href="/assets/Laura_Diaz-Delgado_CV.pdf" target="_blank" rel="noopener">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg></span>
       <span class="txt">
-        <span class="t">Mi CV</span>
+        <span class="t">My CV</span>
         <span class="s">PDF</span>
       </span>
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
